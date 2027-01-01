@@ -24,3 +24,11 @@ Practicing algorithms and data structures
 - Keeping notes on tools I use
 
 *Logged on 2026-12-31 (round 5).*
+
+## Topics I enjoy
+
+- Python and automation
+- Backend APIs
+- Clean and readable code
+
+*Logged on 2027-01-01 (round 6).*
